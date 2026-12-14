@@ -1,80 +1,59 @@
+# My Power BI Dashboard Portfolio 📊
 
-# Data Jobs Dashboard | Power BI
+Data Nerds! This repository is a collection of Power BI dashboards I've developed. It tracks my journey in using Power BI, from foundational reports to more advanced interactive analyses, all aimed at turning data into clear, actionable insights.
 
-![Dashboard Page 1](/Images/Project%201%20page%201.png)
+---
 
-## Introduction
+# Featured Dashboards
 
-Navigating the data job market can be challenging, especially when information about salaries, job opportunities, qualifications, and employment benefits is scattered across multiple platforms.
+Explore the dashboards below. Each has its own dedicated README with more details on the build process and specific features.
 
-This project was developed to help **job seekers, career transitioners, and data professionals** better understand the data job market and make more informed career decisions.
+## Data Jobs Dashboard (V1 - Comprehensive Exploration)
 
-Using a real-world dataset of **2024 data job postings**, I developed an interactive, two-page Power BI dashboard that transforms raw job posting data into meaningful and accessible insights. The dashboard enables users to explore job market trends, compare salaries, identify in-demand roles, and evaluate employment opportunities across different locations.
+![Data Jobs Dashboard GIF](/Images/Project%201%20page%201.png)
 
-## Skills Showcased
+This initial dashboard provides a comprehensive two-page exploration of the data job market, designed for job seekers. It features a high-level summary page and a detailed drill-through page for specific job titles, offering a broad look at market trends and compensation.
 
-Throughout this project, I applied a range of Power BI features and data analytics techniques, covering the entire process from data preparation to interactive reporting.
+**Key Power BI Skills Utilized:**
+* Dashboard Layout & Design
+* Power Query (ETL & Data Shaping)
+* Basic Data Modeling (Table Relationships)
+* Implicit Measures & Standard Aggregations
+* Core Charts (Bar, Line, Area, Column)
+* Map Visualizations for Geospatial Data
+* KPI Cards & Detailed Data Tables
+* Interactive Slicers for Filtering
+* Buttons & Bookmarks for Page Navigation
+* Drill-Through Functionality
 
-- **Data Transformation (ETL) with Power Query:** Cleaned, transformed, and prepared raw data for analysis by handling missing values, adjusting data types, and creating new columns.
-- **Implicit Measures & Data Aggregation:** Used Power BI's built-in aggregation functions to calculate key metrics such as median yearly salary, median hourly salary, and job count.
-- **Data Visualization:** Utilized bar charts, line charts, scatter plots, donut charts, and treemaps to communicate market trends, salary comparisons, and employment characteristics.
-- **Geospatial Analysis:** Leveraged map visualizations to explore the geographical distribution of job opportunities and degree-related information across countries.
-- **KPI Indicators & Matrix Tables:** Used cards, salary gauges, matrix tables, and sparklines to present key performance indicators and detailed market trends.
-- **Dashboard Design & Data Storytelling:** Designed a structured, visually appealing, and user-friendly interface that transforms complex data into easily understandable insights.
-- **Interactive Reporting:**
-    - **Slicers:** Enable users to dynamically filter the report by job title.
-    - **Buttons & Bookmarks:** Provide a smoother and more intuitive navigation experience.
-    - **Drill-Through:** Allow users to transition from a high-level market overview to a detailed analysis of a specific job role.
+[**View Full Project 1 Details (README)**](/Data_Jobs_v1/README.md)
 
-## Dashboard Overview
+---
 
-The report is divided into two complementary pages, allowing users to explore the data job market from both a broad and a role-specific perspective.
+## Data Jobs Dashboard 2.0 (V2 - Single-Page Focus)
 
-### Page 1: High-Level Market Overview
+[![Data Jobs Dashboard 2.0 GIF](../images/Project2_Dashboard_Overview.gif)](./Project2/README.md)
 
-![Dashboard Page 1](/Images/Project%201%20page%201.png)
+[🌐 **View Interactive Dashboard on Power BI Service**](https://lukeb.co/powerbi-project2)
 
-This page serves as the central overview of the data job market, providing a snapshot of job demand and compensation trends throughout 2024.
+Version 2.0 of the Data Jobs Dashboard streamlines the analysis into a highly focused, single-page experience. It's optimized to deliver the most critical insights quickly to job seekers, featuring dynamic interactions and more advanced analytical capabilities.
 
-It helps answer key questions such as:
+**Key Power BI Skills Utilized (demonstrating progression):**
+* 🎨 Advanced Dashboard Design (Single-Page UX & Optimization)
+* ⚙️ Complex Power Query Transformations
+* 🔗 Star Schema Data Modeling Principles
+* 🧮 Explicit DAX Measures (e.g., `CALCULATE`, context modifiers)
+* 📊 Dynamic Visualizations (driven by Parameters/Slicers)
+* ⚙️ Field & Numeric Parameter Implementation for "What-If" Analysis
+* 🗺️ Enhanced Geospatial Insights
+* 🔢 Advanced Card Visualizations
+* 🎚️ Optimized Slicers & Advanced Cross-Filtering Techniques
+* ✨ Report Performance Considerations
 
-- Which data-related job titles are most in demand?
-- How did job posting volumes evolve throughout 2024?
-- How do median hourly and yearly salaries compare across different roles?
-- How does demand for individual job roles change over time?
+[➡️ **View Full Project 2 Details (README)**](./Project2/README.md)
 
-Through interactive visualizations, KPI cards, and a detailed matrix, users can quickly identify market patterns and compare different career opportunities.
+---
 
-### Page 2: Job Title Drill-Through
+## About This Portfolio
 
-![Data Jobs Dashboard Page 2](/Images/Project%201%20page%202.png)
-
-This page provides a deeper analysis of individual job titles, allowing users to move beyond general market trends and explore the characteristics of a specific role.
-
-The detailed analysis includes:
-
-- **Salary Analysis:** Median hourly and yearly salaries, supported by salary range gauges.
-- **Remote Work Opportunities:** Percentage of job postings offering work-from-home opportunities.
-- **Educational Requirements:** Percentage of job postings that do not explicitly mention a degree.
-- **Employment Benefits:** Percentage of job postings mentioning health insurance.
-- **Employment Types:** Distribution of job opportunities by employment schedule.
-- **Job Platforms:** Identification of platforms with the highest number of job postings.
-- **Geographical Distribution:** Exploration of job opportunities and degree-related information across countries.
-
-This page helps users evaluate potential career paths based not only on compensation but also on flexibility, accessibility, benefits, and geographical opportunities.
-
-## Conclusion
-
-This project demonstrates how Power BI can transform raw job posting data into an interactive and practical decision-making tool.
-
-Beyond developing my technical skills in data transformation, visualization, and interactive reporting, this project strengthened my ability to approach real-world business problems through data analytics and effective data storytelling.
-
-Ultimately, the dashboard empowers users to better understand the data job market, evaluate career opportunities, and make more informed professional decisions.
-
-## Tools & Technologies
-
-- Microsoft Power BI Desktop
-- Power Query
-- Data Transformation (ETL)
-- Data Visualization
-- Business Intelligence & Data Analytics
+Each dashboard linked above has its own detailed `README.md` file within its respective project folder. These offer deeper insights into the project objectives, data sources, specific Power BI techniques employed, and a closer look at the dashboard build.
